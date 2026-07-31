@@ -116,6 +116,7 @@ Tools and applications that support the Model Context Protocol:
 ## Resources & Guides
 
 - [Introducing the Model Context Protocol (Anthropic Blog)](https://www.anthropic.com/news/model-context-protocol)
+- [MCP Config Doctor fixtures](https://github.com/supoju/mcp-config-doctor-fixtures) - Redaction-safe MCP client configuration examples for Codex, Gemini CLI, VS Code, validator tests, and bug reports.
 - How to Build Your First MCP Server - Community guide.
 - MCP in Action: Use Cases
 
